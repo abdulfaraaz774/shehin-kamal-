@@ -2,1096 +2,431 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#05090e">
-
-<title>Shehin Kamal | Premium Digital Identity</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b151d">
+<title>Shehin Kamal | SBK Real Estate</title>
+<meta name="description" content="Digital visiting card of Shehin Kamal, Facilities Manager, SBK Real Estate, Dubai.">
+<meta property="og:title" content="Shehin Kamal, Facilities Manager">
+<meta property="og:description" content="SBK Real Estate, Dubai. Call, WhatsApp, email or save the contact.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
 <style>
-:root {
-  --blue: #22caff;
-  --cyan: #a2edff;
-  --silver: #b9c4ce;
-  --dark: #05090e;
-  --muted: #91a4b5;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  color: #effaff;
-  background:
-    radial-gradient(ellipse at 50% 10%, #15364d 0%, transparent 43%),
-    radial-gradient(ellipse at 80% 75%, #071b2a, transparent 42%),
-    #03070c;
-  font-family: Arial, Helvetica, sans-serif;
-  min-height: 100vh;
-  overflow-x: hidden;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  opacity: .17;
-  background-image:
-    linear-gradient(#27caff18 1px, transparent 1px),
-    linear-gradient(90deg, #27caff18 1px, transparent 1px);
-  background-size: 44px 44px;
-}
-
-a {
-  color: inherit;
-}
-
-.container {
-  width: min(1150px, 92%);
-  margin: auto;
-  position: relative;
-}
-
-header {
-  height: 78px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #274052;
-}
-
-.brand {
-  letter-spacing: 4px;
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.brand span {
-  color: var(--blue);
-}
-
-.header-right {
-  color: #6de7b6;
-  font-size: 10px;
-  letter-spacing: 2px;
-}
-
-.hero {
-  display: grid;
-  grid-template-columns: .9fr 1.1fr;
-  align-items: center;
-  gap: 45px;
-  padding: 80px 0 85px;
-}
-
-.eyebrow {
-  font-size: 10px;
-  color: var(--blue);
-  letter-spacing: 4px;
-  text-transform: uppercase;
-}
-
-h1 {
-  font-size: clamp(48px, 7vw, 78px);
-  line-height: .96;
-  letter-spacing: -4px;
-  margin: 23px 0;
-}
-
-h1 span {
-  display: block;
-  color: #91a9bb;
-  font-weight: 300;
-}
-
-.role {
-  color: #a5eaff;
-  font-size: 19px;
-  letter-spacing: 1px;
-}
-
-.company {
-  color: #8199ac;
-  margin-top: 9px;
-  font-size: 12px;
-  letter-spacing: 2px;
-}
-
-.intro {
-  max-width: 430px;
-  color: var(--muted);
-  line-height: 1.9;
-  font-size: 14px;
-  margin-top: 24px;
-}
-
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 28px;
-}
-
-.button {
-  padding: 13px 17px;
-  border-radius: 6px;
-  background: linear-gradient(145deg, #1b3347, #08131e);
-  border: 1px solid #315a74;
-  text-decoration: none;
-  font-size: 11px;
-  letter-spacing: 1px;
-  transition: .25s;
-  cursor: pointer;
-}
-
-.button:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 24px #00baff55;
-}
-
-.button.primary {
-  background: linear-gradient(120deg, #9af0ff, #159bd1);
-  color: #03111a;
-  font-weight: bold;
-}
-
-/* 3D METAL CARD */
-
-.card-stage {
-  perspective: 1400px;
-  position: relative;
-  display: grid;
-  place-items: center;
-  min-height: 390px;
-}
-
-.card-stage::before {
-  content: "";
-  position: absolute;
-  width: 75%;
-  height: 70px;
-  bottom: 28px;
-  background: #00bfff;
-  filter: blur(65px);
-  opacity: .35;
-}
-
-.card {
-  width: min(470px, 100%);
-  aspect-ratio: 1.58;
-  position: relative;
-  transform-style: preserve-3d;
-  z-index: 2;
-  cursor: pointer;
-  transition: transform .15s ease-out;
-}
-
-.card-inner {
-  position: absolute;
-  inset: 0;
-  transform-style: preserve-3d;
-  transition: transform .9s cubic-bezier(.2,.8,.2,1);
-}
-
-.card.flipped .card-inner {
-  transform: rotateY(180deg);
-}
-
-.card-face {
-  position: absolute;
-  inset: 0;
-  border-radius: 17px;
-  overflow: hidden;
-  backface-visibility: hidden;
-  border: 1px solid #9aaab7;
-  background:
-    repeating-linear-gradient(
-      100deg,
-      #ffffff0a 0px,
-      #ffffff0a 1px,
-      transparent 2px,
-      transparent 4px
-    ),
-    linear-gradient(
-      140deg,
-      #77818a 0%,
-      #323b45 12%,
-      #111820 35%,
-      #050a10 65%,
-      #515c66 100%
-    );
-  box-shadow:
-    inset 0 1px 2px #ffffffa0,
-    inset 0 -6px 14px #000,
-    0 35px 75px #000c,
-    0 0 30px #00baff25;
-}
-
-.card-face::before {
-  content: "";
-  position: absolute;
-  inset: 5px;
-  border-radius: 13px;
-  border: 1px solid #ffffff22;
-  pointer-events: none;
-}
-
-.card-face::after {
-  content: "";
-  position: absolute;
-  top: -80%;
-  left: -110%;
-  width: 45%;
-  height: 260%;
-  transform: rotate(28deg);
-  background: linear-gradient(
-    90deg,
-    transparent,
-    #ffffff27,
-    transparent
-  );
-  animation: metalShine 8s infinite;
-  pointer-events: none;
-}
-
-@keyframes metalShine {
-  50%, 100% {
-    left: 170%;
-  }
-}
-
-.card-front {
-  padding: 27px;
-}
-
-.card-back {
-  transform: rotateY(180deg);
-  padding: 27px;
-}
-
-.card-label {
-  position: relative;
-  z-index: 3;
-  display: flex;
-  justify-content: space-between;
-  color: #c0ced9;
-  font-size: 9px;
-  letter-spacing: 2px;
-}
-
-/* CIRCUIT PATTERN */
-
-.circuit-art {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  filter: drop-shadow(0 0 4px #00caff);
-}
-
-.circuit-art path {
-  fill: none;
-  stroke: #20caff;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  opacity: .95;
-}
-
-.circuit-art circle {
-  fill: #8cecff;
-}
-
-/* RAISED PROCESSOR EMBLEM */
-
-.processor {
-  position: absolute;
-  width: 105px;
-  height: 105px;
-  right: 66px;
-  top: 50%;
-  transform: translateY(-50%);
-  display: grid;
-  place-items: center;
-}
-
-.processor-core {
-  width: 70px;
-  height: 70px;
-  position: relative;
-  transform: rotate(45deg);
-  border-radius: 11px;
-  border: 3px solid #b1f4ff;
-  background: linear-gradient(
-    140deg,
-    #e4fbff,
-    #28bce7 27%,
-    #07527d 53%,
-    #071726 76%,
-    #55dfff
-  );
-  box-shadow:
-    0 0 12px #27caff,
-    0 0 32px #00aaff9c,
-    inset 0 0 14px #ffffffa0,
-    0 8px 14px #000b;
-}
-
-.processor-core::before {
-  content: "";
-  position: absolute;
-  inset: 12px;
-  border: 2px solid #d6faff;
-  border-radius: 5px;
-}
-
-.processor-core::after {
-  content: "SBK";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  color: white;
-  font-size: 15px;
-  font-weight: 900;
-  text-shadow: 0 0 8px #00caff;
-  transform: rotate(-45deg);
-}
-
-.pin {
-  position: absolute;
-  background: #49d8ff;
-  box-shadow: 0 0 8px #00caff;
-}
-
-.pin-top, .pin-bottom {
-  width: 3px;
-  height: 17px;
-  left: 50%;
-}
-
-.pin-top { top: -15px; }
-.pin-bottom { bottom: -15px; }
-
-.pin-left, .pin-right {
-  width: 17px;
-  height: 3px;
-  top: 50%;
-}
-
-.pin-left { left: -15px; }
-.pin-right { right: -15px; }
-
-.card-identity {
-  position: absolute;
-  bottom: 28px;
-  left: 28px;
-  z-index: 3;
-}
-
-.card-name {
-  font-size: 22px;
-  font-weight: 900;
-  letter-spacing: 1.5px;
-  text-shadow: 0 2px 8px #000;
-}
-
-.card-position {
-  margin-top: 8px;
-  color: #6de3ff;
-  font-size: 9px;
-  letter-spacing: 3px;
-}
-
-.nfc-mark {
-  position: absolute;
-  right: 25px;
-  bottom: 25px;
-  z-index: 3;
-  color: #a1eaff;
-  border: 1px solid #40cfff;
-  padding: 8px 10px;
-  border-radius: 5px;
-  font-size: 9px;
-  letter-spacing: 1px;
-}
-
-/* BACK OF PHYSICAL CARD */
-
-.back-heading {
-  margin-top: 24px;
-  font-size: 18px;
-  letter-spacing: 2px;
-  position: relative;
-  z-index: 3;
-}
-
-.back-subheading {
-  color: #62dfff;
-  margin-top: 8px;
-  font-size: 9px;
-  letter-spacing: 3px;
-  position: relative;
-  z-index: 3;
-}
-
-.back-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  margin-top: 25px;
-  position: relative;
-  z-index: 3;
-}
-
-.back-item {
-  padding: 12px 9px;
-  border: 1px solid #3c819e;
-  background: #071a29d9;
-  border-radius: 5px;
-  color: #d0f1ff;
-  font-size: 10px;
-}
-
-.back-bottom {
-  position: absolute;
-  bottom: 26px;
-  left: 27px;
-  color: #9ceaff;
-  font-size: 9px;
-  letter-spacing: 2px;
-  z-index: 3;
-}
-
-.rotate-hint {
-  position: absolute;
-  bottom: -3px;
-  color: #8aa9bd;
-  font-size: 9px;
-  letter-spacing: 2px;
-}
-
-/* COMMAND CENTRE */
-
-.command-section {
-  border-top: 1px solid #254052;
-  padding: 55px 0;
-}
-
-.section-title {
-  font-size: 27px;
-  margin: 14px 0 25px;
-}
-
-.command-grid {
-  display: grid;
-  grid-template-columns: 1.3fr .7fr;
-  gap: 15px;
-}
-
-.command-panel {
-  border: 1px solid #2a526b;
-  background: linear-gradient(145deg, #102131, #070d15);
-  border-radius: 12px;
-  padding: 20px;
-  overflow: hidden;
-}
-
-.panel-heading {
-  color: #8ba8bc;
-  font-size: 9px;
-  letter-spacing: 2px;
-  margin-bottom: 16px;
-}
-
-.building-visual {
-  min-height: 235px;
-  display: flex;
-  justify-content: center;
-  align-items: end;
-  gap: 9px;
-  position: relative;
-  padding: 15px 10px 0;
-  background:
-    radial-gradient(ellipse at center bottom, #087eb155, transparent 65%),
-    linear-gradient(#0a1b29, #07111b);
-  border-radius: 8px;
-}
-
-.building {
-  width: 21%;
-  position: relative;
-  border: 1px solid #3abfe8;
-  background: linear-gradient(90deg, #102b42, #1c5270, #10263b);
-  box-shadow: 0 0 17px #00baff2b;
-}
-
-.building:nth-child(1) { height: 115px; }
-.building:nth-child(2) { height: 175px; }
-.building:nth-child(3) { height: 145px; }
-.building:nth-child(4) { height: 95px; }
-
-.building::after {
-  content: "";
-  position: absolute;
-  inset: 10px 5px;
-  background-image:
-    linear-gradient(90deg, transparent 45%, #65dfff 46%, #65dfff 55%, transparent 56%),
-    linear-gradient(transparent 45%, #65dfff 46%, #65dfff 55%, transparent 56%);
-  background-size: 15px 15px;
-  opacity: .7;
-}
-
-.command-stats {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-}
-
-.stat {
-  padding: 15px;
-  border: 1px solid #25475b;
-  border-radius: 8px;
-  background: #091723;
-}
-
-.stat-value {
-  color: #4bd5ff;
-  font-size: 19px;
-  font-weight: bold;
-}
-
-.stat-label {
-  margin-top: 7px;
-  font-size: 9px;
-  color: #90a9bb;
-  letter-spacing: 1px;
-}
-
-.command-note {
-  margin-top: 15px;
-  color: #8ba6b8;
-  font-size: 11px;
-  line-height: 1.7;
-}
-
-/* PROFESSIONAL CAPABILITIES */
-
-.capabilities {
-  border-top: 1px solid #254052;
-  padding: 55px 0;
-}
-
-.capability-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-}
-
-.capability {
-  border: 1px solid #2b526a;
-  background: linear-gradient(145deg, #142b3c, #08111a);
-  padding: 23px;
-  border-radius: 10px;
-}
-
-.capability-icon {
-  font-size: 25px;
-  color: #4bd6ff;
-}
-
-.capability h3 {
-  font-size: 14px;
-  margin: 15px 0 9px;
-}
-
-.capability p {
-  color: #91a7b8;
-  font-size: 11px;
-  line-height: 1.7;
-}
-
-/* CONTACT */
-
-.contact-section {
-  border-top: 1px solid #254052;
-  padding: 55px 0;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 250px;
-  gap: 15px;
-}
-
-.contact-panel, .qr-panel {
-  background: linear-gradient(145deg, #12293a, #070e16);
-  border: 1px solid #2a526b;
-  border-radius: 10px;
-  padding: 22px;
-}
-
-.contact-row {
-  padding: 14px 0;
-  border-bottom: 1px solid #294354;
-  font-size: 13px;
-  overflow-wrap: anywhere;
-}
-
-.contact-row:last-child {
-  border: none;
-}
-
-.contact-row small {
-  display: block;
-  color: #83a6bc;
-  font-size: 9px;
-  letter-spacing: 2px;
-  margin-bottom: 7px;
-}
-
-.contact-row a {
-  color: #f0fbff;
-  text-decoration: none;
-}
-
-.qr-panel {
-  text-align: center;
-}
-
-.qr-image {
-  width: 165px;
-  height: 165px;
-  padding: 8px;
-  margin: 20px auto;
-  display: block;
-  background: white;
-  border-radius: 8px;
-}
-
-.qr-panel p {
-  color: #90a7b8;
-  font-size: 10px;
-  line-height: 1.6;
-}
-
-footer {
-  padding: 27px;
-  border-top: 1px solid #254052;
-  color: #7891a3;
-  text-align: center;
-  font-size: 9px;
-  letter-spacing: 3px;
-}
-
-@media(max-width: 800px) {
-  .hero {
-    grid-template-columns: 1fr;
-    padding: 55px 0;
-  }
-
-  .command-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .capability-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media(max-width: 520px) {
-  .header-right {
-    font-size: 8px;
-  }
-
-  .card-stage {
-    min-height: 310px;
-  }
-
-  .card-front, .card-back {
-    padding: 18px;
-  }
-
-  .processor {
-    right: 32px;
-    transform: translateY(-50%) scale(.8);
-  }
-
-  .card-name {
-    font-size: 16px;
-  }
-
-  .card-identity {
-    left: 19px;
-    bottom: 20px;
-  }
-
-  .nfc-mark {
-    right: 16px;
-    bottom: 16px;
-  }
-
-  .capability-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media(prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation: none !important;
-    transition: none !important;
-  }
+:root{color-scheme:dark;--bg:#0b151d;--ink:#eef4f7;--soft:#a9bbc6;--blue:#58c4ec;--line:#ffffff24}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Jost,"Century Gothic",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,48px)}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:#16252fd9;color:var(--ink);font:500 17px Jost,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#05202c}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+canvas{display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+.hero{position:relative;height:100vh;height:100svh;min-height:620px;max-height:1000px;overflow:hidden;background:linear-gradient(#152735,#0b151d 62%)}
+#stage{position:absolute;inset:0;touch-action:pan-y;cursor:grab}
+#stage:active{cursor:grabbing}
+#stage canvas{width:100%;height:100%}
+#stage.flat{display:grid;place-items:start center;padding-top:110px}
+#stage.flat canvas{width:min(88%,480px);height:auto;border-radius:16px}
+.top{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;pointer-events:none}
+.top>*{pointer-events:auto}
+.top b{font-weight:600;font-size:18px}
+.top .btn{min-height:44px;padding:0 16px;font-size:16px}
+.who{position:absolute;z-index:2;left:20px;right:20px;bottom:max(20px,env(safe-area-inset-bottom));pointer-events:none}
+.who>*{pointer-events:auto}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(#0b151d00,#0b151dd9 45%,#0b151d);pointer-events:none}
+.who h1{font-size:clamp(38px,6vw,64px)}
+.who p{color:var(--soft);margin-top:4px;font-size:18px}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.acts .main{grid-column:1/-1}
+.acts .btn{padding:0 8px}
+@media(min-width:860px){
+ .hero::after{inset:0 auto 0 0;width:50%;height:auto;background:linear-gradient(90deg,#0b151dcc,#0b151d00)}
+ .who{left:max(40px,50vw - 590px);right:auto;bottom:auto;top:50%;transform:translateY(-50%);width:380px}
+ .top{padding:22px max(40px,50vw - 590px)}
 }
 </style>
 </head>
-
 <body>
-
-<div class="container">
-
-<header>
-  <div class="brand">SBK <span>REAL ESTATE</span></div>
-  <div class="header-right">● DIGITAL IDENTITY ACTIVE</div>
-</header>
-
 <main>
-
-<!-- PROFILE AND 3D METAL CARD -->
-
-<section class="hero">
-
-<div class="profile">
-  <div class="eyebrow">PREMIUM DIGITAL IDENTITY / DUBAI</div>
-
-  <h1>Shehin <span>Kamal.</span></h1>
-
-  <div class="role">Facilities Manager</div>
-  <div class="company">SBK REAL ESTATE · DUBAI, UAE</div>
-
-  <p class="intro">
-    Connecting property operations, building services and
-    facilities management through a professional digital identity.
-    Connect directly with Shehin Kamal.
-  </p>
-
-  <div class="actions">
-    <a class="button primary" href="tel:+971561797670">☎ CALL</a>
-
-    <a class="button"
-       href="https://wa.me/971561797670"
-       target="_blank" rel="noopener">WHATSAPP</a>
-
-    <a class="button"
-       href="mailto:shehin.kamal@sbkrealestate.com">EMAIL</a>
-
-    <a class="button" href="/contact.vcf">SAVE CONTACT</a>
-  </div>
-</div>
-
-<div>
-  <div class="card-stage" id="stage">
-
-    <div class="card" id="card">
-      <div class="card-inner">
-
-        <!-- FRONT -->
-
-        <div class="card-face card-front">
-
-          <svg class="circuit-art" viewBox="0 0 470 298"
-               preserveAspectRatio="none">
-
-            <path d="M220 145 H280 V75 H350 V40 H435"/>
-            <path d="M280 145 H320 V205 H440"/>
-            <path d="M260 155 H300 V250 H390"/>
-            <path d="M320 205 H360 V275 H440"/>
-            <path d="M20 55 H80 V80 H125"/>
-            <path d="M20 75 H60 V110 H120"/>
-            <path d="M20 220 H75 V200 H120"/>
-            <path d="M20 240 H95 V220 H130"/>
-            <path d="M155 20 V55 H190"/>
-            <path d="M155 275 V240 H190"/>
-            <path d="M20 145 H70"/>
-            <path d="M385 110 H445"/>
-            <path d="M365 65 H400 V25"/>
-            <path d="M370 230 H420 V260"/>
-
-            <circle cx="435" cy="40" r="3"/>
-            <circle cx="440" cy="205" r="3"/>
-            <circle cx="390" cy="250" r="3"/>
-            <circle cx="20" cy="55" r="3"/>
-            <circle cx="20" cy="220" r="3"/>
-            <circle cx="155" cy="20" r="3"/>
-          </svg>
-
-          <div class="card-label">
-            <span>SBK / PREMIUM ACCESS</span>
-            <span>01 — 02</span>
-          </div>
-
-          <div class="processor">
-            <div class="processor-core">
-              <i class="pin pin-top"></i>
-              <i class="pin pin-bottom"></i>
-              <i class="pin pin-left"></i>
-              <i class="pin pin-right"></i>
-            </div>
-          </div>
-
-          <div class="card-identity">
-            <div class="card-name">SHEHIN KAMAL</div>
-            <div class="card-position">
-              FACILITIES MANAGER · DUBAI
-            </div>
-          </div>
-
-          <div class="nfc-mark">◔ NFC TAP</div>
-
-        </div>
-
-        <!-- BACK -->
-
-        <div class="card-face card-back">
-
-          <div class="card-label">
-            <span>SBK REAL ESTATE</span>
-            <span>02 — 02</span>
-          </div>
-
-          <div class="back-heading">
-            FACILITIES OPERATIONS
-          </div>
-
-          <div class="back-subheading">
-            CONNECTED PROPERTY MANAGEMENT
-          </div>
-
-          <div class="back-grid">
-            <div class="back-item">⌂ Property Operations</div>
-            <div class="back-item">⚙ Maintenance</div>
-            <div class="back-item">◈ Service Quality</div>
-            <div class="back-item">⌁ Operations Control</div>
-          </div>
-
-          <div class="back-bottom">
-            TAP · CONNECT · SAVE CONTACT
-          </div>
-
-        </div>
-
-      </div>
+<section class="hero" aria-label="Visiting card">
+  <div id="stage" role="img" aria-label="Metal visiting card for Shehin Kamal. Drag to turn it, tap to flip it."></div>
+  <div class="top"><b>SBK Real Estate</b><button class="btn" id="flip" type="button">Flip card</button></div>
+  <div class="who">
+    <h1>Shehin Kamal</h1>
+    <p>Facilities Manager, Dubai</p>
+    <div class="acts">
+      <a class="btn main vcf" href="contact.vcf">Save contact</a>
+      <a class="btn" href="tel:+971561797670">Call</a>
+      <a class="btn" href="https://wa.me/971561797670" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="mailto:shehin.kamal@sbkrealestate.com">Email</a>
     </div>
-  </div>
-
-  <div class="rotate-hint">
-    TOUCH OR CLICK THE METAL CARD TO ROTATE
-  </div>
-</div>
-
-</section>
-
-<!-- FACILITIES COMMAND CENTRE -->
-
-<section class="command-section">
-
-  <div class="eyebrow">FACILITIES COMMAND CENTRE</div>
-  <h2 class="section-title">Building operations environment.</h2>
-
-  <div class="command-grid">
-
-    <div class="command-panel">
-      <div class="panel-heading">
-        ARCHITECTURAL BUILDING VISUALIZATION
-      </div>
-
-      <div class="building-visual">
-        <div class="building"></div>
-        <div class="building"></div>
-        <div class="building"></div>
-        <div class="building"></div>
-      </div>
-
-      <p class="command-note">
-        A visual representation of connected property
-        operations and building infrastructure.
-      </p>
-    </div>
-
-    <div class="command-panel">
-      <div class="panel-heading">
-        FACILITIES MANAGEMENT DOMAINS
-      </div>
-
-      <div class="command-stats">
-        <div class="stat">
-          <div class="stat-value">01</div>
-          <div class="stat-label">PROPERTY OPERATIONS</div>
-        </div>
-
-        <div class="stat">
-          <div class="stat-value">02</div>
-          <div class="stat-label">MAINTENANCE</div>
-        </div>
-
-        <div class="stat">
-          <div class="stat-value">03</div>
-          <div class="stat-label">SERVICE QUALITY</div>
-        </div>
-
-        <div class="stat">
-          <div class="stat-value">04</div>
-          <div class="stat-label">OPERATIONS CONTROL</div>
-        </div>
-      </div>
-
-      <p class="command-note">
-        Illustrative interface, not live building or
-        company operational data.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-<!-- PROFESSIONAL IDENTITY -->
-
-<section class="capabilities">
-
-  <div class="eyebrow">PROFESSIONAL IDENTITY</div>
-  <h2 class="section-title">Facilities. Connected.</h2>
-
-  <div class="capability-grid">
-
-    <div class="capability">
-      <div class="capability-icon">⌂</div>
-      <h3>Property Operations</h3>
-      <p>Building services and facilities coordination.</p>
-    </div>
-
-    <div class="capability">
-      <div class="capability-icon">⚙</div>
-      <h3>Maintenance Management</h3>
-      <p>Maintenance coordination and service follow-up.</p>
-    </div>
-
-    <div class="capability">
-      <div class="capability-icon">◈</div>
-      <h3>Service Performance</h3>
-      <p>Quality checks and operational service delivery.</p>
-    </div>
-
   </div>
 </section>
 
-<!-- CONTACT AND QR -->
-
-<section class="contact-section">
-
-  <div class="eyebrow">DIRECT CONNECTION</div>
-  <h2 class="section-title">Connect with Shehin.</h2>
-
-  <div class="contact-grid">
-
-    <div class="contact-panel">
-
-      <div class="contact-row">
-        <small>MOBILE</small>
-        <a href="tel:+971561797670">+971 56 179 7670</a>
-      </div>
-
-      <div class="contact-row">
-        <small>WHATSAPP</small>
-        <a href="https://wa.me/971561797670"
-           target="_blank" rel="noopener">
-          Send a WhatsApp message
-        </a>
-      </div>
-
-      <div class="contact-row">
-        <small>EMAIL</small>
-        <a href="mailto:shehin.kamal@sbkrealestate.com">
-          shehin.kamal@sbkrealestate.com
-        </a>
-      </div>
-
-      <div class="contact-row">
-        <small>COMPANY</small>
-        SBK Real Estate
-      </div>
-
-      <div class="contact-row">
-        <small>LOCATION</small>
-        Dubai, United Arab Emirates
-      </div>
-
-      <div class="actions">
-        <a class="button primary" href="/contact.vcf">
-          DOWNLOAD CONTACT
-        </a>
-      </div>
-
+<style>
+.site{background:#101f2a;display:grid}
+#tower{height:min(74vh,560px);touch-action:pan-y;cursor:grab;background:linear-gradient(#27435a,#c48f6d 78%,#1b2830)}
+#tower canvas{width:100%;height:100%}
+.does{padding:40px 20px 52px}
+.does>p{color:var(--soft);margin-top:12px;max-width:46ch}
+.views{margin-top:24px;border-top:1px solid var(--line)}
+.views button{display:block;width:100%;text-align:left;padding:15px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:500 20px/1.3 Jost,Arial,sans-serif;cursor:pointer}
+.views span{display:block;font-weight:400;font-size:16px;color:var(--soft);margin-top:2px}
+.views [aria-pressed=true]{color:var(--blue)}
+.does small{display:block;margin-top:18px;font-size:14px;color:var(--soft)}
+@media(min-width:860px){.site{grid-template-columns:1.25fr 1fr}#tower{height:660px}.does{align-self:center;padding:40px max(40px,50vw - 590px) 40px 56px}}
+</style>
+<section class="site">
+  <div id="tower" role="img" aria-label="3D model of a residential tower at dusk. Drag to look around."></div>
+  <div class="does">
+    <h2>Keeping buildings running</h2>
+    <p>Property operations, building services and facilities management, through one contact.</p>
+    <div class="views" id="views">
+      <button type="button" aria-pressed="true" data-v="all">Property operations<span>Building services and facilities coordination.</span></button>
+      <button type="button" aria-pressed="false" data-v="roof">Maintenance<span>Maintenance coordination and service follow-up.</span></button>
+      <button type="button" aria-pressed="false" data-v="lobby">Service quality<span>Quality checks and operational service delivery.</span></button>
+      <button type="button" aria-pressed="false" data-v="floors">Operations control<span>Connected property operations and building infrastructure.</span></button>
     </div>
-
-    <div class="qr-panel">
-      <div class="eyebrow">SCAN TO CONNECT</div>
-
-      <img class="qr-image"
-           src="/qr.png"
-           alt="Shehin Kamal profile QR code">
-
-      <p>
-        Scan to open the digital profile.
-        The local QR is for development testing.
-      </p>
-    </div>
-
+    <small>Illustrative model, not a live view of an SBK property.</small>
   </div>
-
 </section>
 
+<style>
+.meet{background:#eef1f2;color:#10202a;padding:56px 0}
+.meet .wrap{display:grid;gap:36px}
+.meet dl{margin:22px 0 0}
+.meet dl div{padding:13px 0;border-bottom:1px solid #10202a26}
+.meet dt{font-size:15px;color:#4b5f6b}
+.meet dd{margin:0;font-size:20px;font-weight:500;overflow-wrap:anywhere}
+.meet a:not(.btn){text-decoration-color:#0b7ba8;text-underline-offset:4px}
+.meet .btn{background:#10202a;border-color:#10202a;color:#fff}
+.meet .btn.main{background:#0b6f98;border-color:#0b6f98;color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.scan{text-align:center;align-self:center}
+#qr{width:min(260px,70vw);height:auto;margin:0 auto 14px;background:#fff;border-radius:14px}
+@media(min-width:760px){.meet .wrap{grid-template-columns:1.5fr 1fr}}
+</style>
+<section class="meet"><div class="wrap">
+  <div>
+    <h2>Contact Shehin</h2>
+    <dl>
+      <div><dt>Mobile and WhatsApp</dt><dd><a href="tel:+971561797670">+971 56 179 7670</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:shehin.kamal@sbkrealestate.com">shehin.kamal@sbkrealestate.com</a></dd></div>
+      <div><dt>Company</dt><dd>SBK Real Estate</dd></div>
+      <div><dt>Location</dt><dd>Dubai, United Arab Emirates</dd></div>
+    </dl>
+    <div class="row"><a class="btn main vcf" href="contact.vcf">Save contact</a><button class="btn" id="share" type="button">Share card</button></div>
+    <p id="shared" role="status"></p>
+  </div>
+  <div class="scan"><canvas id="qr" width="660" height="660" role="img" aria-label="QR code that opens this card"></canvas><p>Scan to open this card</p></div>
+</div></section>
+
+<style>
+.nfc{padding:28px 0 40px;background:#0b151d}
+.nfc summary{cursor:pointer;min-height:44px;padding:9px 0;font-weight:500;color:var(--soft)}
+.nfc details>div{display:grid;gap:26px;padding:14px 0 10px}
+.nfc h3{font-weight:500;font-size:21px;margin-bottom:6px}
+.nfc p,.nfc li{color:var(--soft)}
+.nfc ol{margin:0;padding-left:20px}
+.nfc code{display:block;margin:10px 0;color:var(--ink);font-size:15px;overflow-wrap:anywhere}
+#nfcmsg{margin-top:12px;color:var(--ink)}
+@media(min-width:760px){.nfc details>div{grid-template-columns:1fr 1fr}}
+</style>
+<footer class="nfc" id="nfc"><div class="wrap"><details>
+  <summary>Set up an NFC card or tag</summary>
+  <div>
+    <section><h3>On Android</h3><p>Open this page in Chrome, turn NFC on, press the button and hold a blank tag to the back of the phone.</p>
+      <div class="row"><button class="btn main" id="write" type="button">Write NFC tag</button></div><p id="nfcmsg" role="status"></p></section>
+    <section><h3>On iPhone</h3><ol><li>Install a free NFC writing app such as NFC Tools.</li><li>Choose Write, add a URL record and paste the link below.</li><li>Hold the tag to the top edge of the iPhone.</li></ol>
+      <code id="link"></code><button class="btn" id="copy" type="button">Copy link</button></section>
+  </div>
+</details></div></footer>
 </main>
 
-<footer>
-  SBK REAL ESTATE · PREMIUM DIGITAL IDENTITY
-</footer>
-
-</div>
-
 <script>
-const card = document.getElementById("card");
-const stage = document.getElementById("stage");
+/* ---------- card data and phone features (work even without 3D) ---------- */
+const PROFILE_URL='https://abdulfaraaz774.github.io/shehin-kamal-/';   // the address written to the NFC tag and in the QR
+const QR='1fcc0227f/104125d41/175c4385d/17502435d/175df1a5d/105fc2441/1fd55557f/1f17900/17cdcf57c/14b19e26f/e70f9cd6/d34bfc5f/1d787113b/528aca47/9cef98ca/1ab924cfc/16def96b1/1b101666d/174ea45f4/339a2cbf/15c7c69bb/1600b1a41/13fd4a026/1400539bf/10eecb5f3/135f115/1fcc29756/10543c31e/175bb1df9/17522c89d/1750b596c/104ce0c5c/1fd2787e2'.split('/');
+const VCARD=['BEGIN:VCARD','VERSION:3.0','N:Kamal;Shehin;;;','FN:Shehin Kamal','ORG:SBK Real Estate','TITLE:Facilities Manager','TEL;TYPE=CELL:+971561797670','EMAIL;TYPE=WORK:shehin.kamal@sbkrealestate.com','ADR;TYPE=WORK:;;;Dubai;;;United Arab Emirates','URL:'+PROFILE_URL,'END:VCARD',''].join('\r\n');
+const $=id=>document.getElementById(id);
 
-card.addEventListener("click", () => {
-  card.classList.toggle("flipped");
-  card.style.transform = "";
+function drawQR(g,x,y,size,dark){
+  const n=QR.length,c=size/n;g.fillStyle=dark;
+  QR.forEach((h,r)=>[...BigInt('0x'+h).toString(2).padStart(n,'0')].forEach((b,i)=>{if(b==='1')g.fillRect(x+i*c,y+r*c,c+.6,c+.6)}));
+}
+{const g=$('qr').getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,660,660);drawQR(g,60,60,540,'#10202a')}
+
+// contact.vcf is the best route on phones; if it was not uploaded, build the contact in the page instead
+fetch('contact.vcf',{method:'HEAD'}).then(r=>{if(!r.ok)throw 0}).catch(()=>{
+  const u=URL.createObjectURL(new Blob([VCARD],{type:'text/vcard'}));
+  document.querySelectorAll('.vcf').forEach(a=>{a.href=u;a.download='Shehin-Kamal.vcf'});
 });
 
-stage.addEventListener("mousemove", (event) => {
-  if (card.classList.contains("flipped")) return;
-
-  const rect = stage.getBoundingClientRect();
-
-  const x = (event.clientX - rect.left) / rect.width;
-  const y = (event.clientY - rect.top) / rect.height;
-
-  const rotateY = (x - .5) * 17;
-  const rotateX = (.5 - y) * 12;
-
-  card.style.transform =
-    `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-});
-
-stage.addEventListener("mouseleave", () => {
-  card.style.transform = "";
-});
+async function copyLink(out){
+  try{await navigator.clipboard.writeText(PROFILE_URL);out.textContent='Link copied'}catch{out.textContent=PROFILE_URL}
+}
+$('share').onclick=async()=>{
+  if(navigator.share){try{await navigator.share({title:'Shehin Kamal, SBK Real Estate',url:PROFILE_URL});return}catch(e){if(e.name==='AbortError')return}}
+  copyLink($('shared'));
+};
+$('link').textContent=PROFILE_URL;
+$('copy').onclick=async()=>{await copyLink($('copy'))};
+if(location.hash==='#nfc')document.querySelector('.nfc details').open=true;
+$('write').onclick=async()=>{
+  const m=$('nfcmsg');
+  if(!('NDEFReader' in window)){m.textContent='This browser cannot write tags. Use Chrome on an Android phone, or follow the iPhone steps.';return}
+  try{
+    m.textContent='Hold the tag to the back of the phone…';
+    await new NDEFReader().write({records:[{recordType:'url',data:PROFILE_URL}]});
+    m.textContent='Done. Tap the tag with any phone to test it.';
+  }catch(e){m.textContent=e.name==='NotAllowedError'?'NFC permission was refused. Allow it in Chrome and try again.':e.name==='NotSupportedError'?'This phone has no NFC, or the tag is not supported.':e.name==='NotReadableError'?'Turn on NFC in the phone settings and try again.':'The tag was not written. Hold it still and try again.'}
+};
 </script>
 
+<script type="module">
+/* ---------- card artwork: colour, roughness/metalness and relief maps ---------- */
+const W=2048,H=1292,S=W/470;
+function face(draw){
+  const mk=(k=1)=>{const c=document.createElement('canvas');c.width=W*k;c.height=H*k;const g=c.getContext('2d');g.scale(S*k,S*k);return g};
+  const col=mk(),orm=mk(),bmp=mk(.5),all=[col,orm,bmp];
+  const h=H/S;
+  const base=col.createLinearGradient(0,0,470,h);base.addColorStop(0,'#59646c');base.addColorStop(.5,'#434d55');base.addColorStop(1,'#4d5860');
+  col.fillStyle=base;col.fillRect(0,0,470,h);
+  orm.fillStyle='rgb(0,104,255)';orm.fillRect(0,0,470,h);
+  bmp.fillStyle='#808080';bmp.fillRect(0,0,470,h);
+  for(let i=0;i<9000;i++){                       // brushed grain
+    const x=Math.random()*560-90,y=Math.random()*h,l=30+Math.random()*190,a=Math.random();
+    col.fillStyle=a>.5?`rgba(255,255,255,${a*.045})`:`rgba(0,0,0,${.1-a*.1})`;col.fillRect(x,y,l,.25);
+    orm.fillStyle=`rgba(0,${a>.5?150:60},255,.16)`;orm.fillRect(x,y,l,.25);
+    bmp.fillStyle=a>.5?'rgba(255,255,255,.05)':'rgba(0,0,0,.05)';bmp.fillRect(x,y,l,.25);
+  }
+  // paint(kind,fn): the same drawing goes to all maps with that material's values
+  const K={steel:['#f2f6f8','rgb(0,84,110)','#4c4c4c'],enamel:['#1d9fd2','rgb(0,50,40)','#4a4a4a'],white:['#f6f8f9','rgb(0,120,0)','#8a8a8a'],ink:['#10202a','rgb(0,120,0)','#808080']};
+  const paint=(k,fn)=>all.forEach((g,i)=>{g.save();g.fillStyle=g.strokeStyle=K[k][i];g.lineCap=g.lineJoin='round';fn(g,K[k][i]);g.restore()});
+  const text=(k,s,x,y,px,w=500,ls=0,al='left')=>paint(k,g=>{g.font=`${w} ${px}px Jost,"Century Gothic",Arial,sans-serif`;g.letterSpacing=ls*S+'px';g.textAlign=al;g.fillText(s,x,y)});
+  draw(paint,text,h);
+  return{col:col.canvas,orm:orm.canvas,bmp:bmp.canvas};
+}
+const waves=(g,x,y)=>{g.lineWidth=2.1;[6,12,18].forEach(r=>{g.beginPath();g.arc(x,y,r,-.85,.85);g.stroke()})};
+const front=()=>face((paint,text,h)=>{
+  const CX=345,CY=128;
+  const tr=[[[372,101],[398,75],[398,42],[440,42]],[[380,109],[410,79],[442,79]],[[388,117],[401,104],[442,104]],[[318,101],[292,75],[292,28]],[[310,109],[276,75],[276,48],[236,48]],[[302,117],[284,99],[214,99],[196,81],[196,56]],
+    [[372,155],[398,181],[398,206],[440,206]],[[380,147],[412,179],[442,179]],[[388,139],[401,152],[442,152]],[[318,155],[292,181],[292,226]],[[310,147],[270,187],[222,187]],[[302,139],[284,157],[196,157],[176,177],[120,177]],[[292,128],[150,128],[132,110],[28,110]],[[345,74],[345,28]],[[345,182],[345,232]]];
+  paint('enamel',g=>{g.lineWidth=1.9;tr.forEach(t=>{g.beginPath();t.forEach((p,i)=>i?g.lineTo(...p):g.moveTo(...p));g.stroke()})});
+  paint('steel',g=>tr.forEach(t=>{const p=t.at(-1);g.beginPath();g.arc(...p,3.6,0,7);g.fill()}));
+  text('steel','SBK Real Estate',28,46,17,600,.2);
+  text('steel','Shehin Kamal',27,h-51,34,500,.1);
+  text('steel','Facilities Manager, Dubai',28,h-28,14.5,500,.3);
+  paint('steel',g=>waves(g,419,h-36));
+  paint('steel',g=>{g.lineWidth=1;g.strokeRect(9,9,452,h-18)});
+});
+const back=()=>face((paint,text,h)=>{
+  text('steel','Facilities operations',28,52,23,500,.1);
+  ['Property operations','Maintenance','Service quality','Operations control'].forEach((t,i)=>{
+    const y=96+i*31;paint('enamel',g=>{g.beginPath();g.moveTo(33,y-10);g.lineTo(38,y-5);g.lineTo(33,y);g.lineTo(28,y-5);g.fill()});
+    text('steel',t,48,y,16,500,.2)});
+  text('steel','+971 56 179 7670',28,h-46,16,500,.3);
+  text('steel','shehin.kamal@sbkrealestate.com',28,h-26,13.5,500,.1);
+  const q=162,x=470-28-q,y=(h-q)/2;
+  paint('white',g=>{g.beginPath();g.roundRect(x,y,q,q,8);g.fill()});
+  paint('ink',(g,c)=>drawQR(g,x+13,y+13,q-26,c));
+  paint('steel',g=>{g.lineWidth=1;g.strokeRect(9,9,452,h-18)});
+});
+
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const stage=$('stage');
+await Promise.race([Promise.all([document.fonts.load('500 30px Jost'),document.fonts.load('600 30px Jost')]).catch(()=>{}),new Promise(r=>setTimeout(r,2500))]);
+
+let THREE,ren;
+try{
+  THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js');
+  ren=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
+}catch(e){                                       // no WebGL or no network: show the artwork flat, still flippable
+  const f=[front().col,back().col];let s=0;stage.classList.add('flat');stage.append(f[0]);
+  $('flip').onclick=stage.onclick=()=>stage.replaceChildren(f[s^=1]);
+}
+if(ren){
+const T=THREE,PR=Math.min(devicePixelRatio||1,2);
+const setup=r=>{r.setPixelRatio(PR);r.toneMapping=T.ACESFilmicToneMapping;return r};
+const tex=(c,srgb,an=8)=>{const t=new T.CanvasTexture(c);if(srgb)t.colorSpace=T.SRGBColorSpace;t.anisotropy=an;return t};
+const cv=(w,h,fn)=>{const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);return c};
+function envMap(r,panels,amb){                   // photo-studio lighting for reflections
+  const s=new T.Scene();s.background=new T.Color(amb);
+  panels.forEach(([x,y,z,w,h,c,i])=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i),side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);s.add(m)});
+  const p=new T.PMREMGenerator(r),t=p.fromScene(s,.015).texture;p.dispose();return t;
+}
+// run a draw loop only while its box is on screen
+function live(el,frame){let on=false,last=0;const tick=t=>{if(!on)return;frame(Math.min((t-last)/1000,.05),t/1000);last=t;requestAnimationFrame(tick)};
+  const io=new IntersectionObserver(([e])=>{const w=on;on=e.isIntersecting;if(on&&!w){last=performance.now();requestAnimationFrame(tick)}});io.observe(el)}
+
+/* ---------- scene 1: the metal card ---------- */
+{
+  setup(ren);stage.append(ren.domElement);
+  const sc=new T.Scene(),cam=new T.PerspectiveCamera(26,1,.1,80);
+  sc.background=new T.Color('#0b151d');sc.fog=new T.Fog('#0b151d',11,24);
+  sc.environment=envMap(ren,[[0,7,3,9,3,'#ffffff',9],[-7,2,4,2,7,'#ffe0bd',8],[7,1,5,2.4,7,'#bfe4ff',7],[0,1,9,12,1.2,'#dfeaf0',3],[0,-1,-8,16,5,'#ffb27a',1.2],[2,3,-7,3,4,'#8fd0f0',5]],'#1a252d');
+  // evening city, out of focus
+  const city=cv(1024,512,(g,w,h)=>{
+    const s=g.createLinearGradient(0,0,0,h);s.addColorStop(0,'#101f2c');s.addColorStop(.55,'#2b4356');s.addColorStop(.86,'#8c6a5a');s.addColorStop(1,'#3a3236');g.fillStyle=s;g.fillRect(0,0,w,h);
+    const sm=cv(80,40,(q,a,b)=>{q.drawImage(g.canvas,0,0,a,b);q.scale(a/w,b/h);for(let i=0;i<34;i++){const x=i*31+Math.random()*16,bw=20+Math.random()*30,bh=80+Math.random()**2*300;q.fillStyle=`rgba(${14+i%3*4},${26+i%3*4},${37+i%3*5},.88)`;q.fillRect(x,h-bh,bw,bh)}});g.imageSmoothingQuality='high';g.drawImage(sm,0,0,w,h);
+    for(let i=0;i<150;i++){const x=Math.random()*w,y=h-Math.random()**1.5*h*.62,r=4+Math.random()*10,c=['255,190,120','255,214,160','150,210,240','255,150,100'][i%4];g.fillStyle=`rgba(${c},${.1+Math.random()*.32})`;g.beginPath();g.arc(x,y,r,0,7);g.fill();g.strokeStyle=`rgba(${c},.25)`;g.stroke()}
+  });
+  const bd=new T.Mesh(new T.PlaneGeometry(26,13),new T.MeshBasicMaterial({map:tex(city,1),fog:false,toneMapped:false}));
+  const FL=-1.22;bd.position.set(0,FL+6.3,-9);sc.add(bd);
+  const bd2=bd.clone();bd2.scale.y=-1;bd2.position.y=FL-6.3;sc.add(bd2);
+
+  // card body
+  const w=3.37,h=w*H/W,r=.125,t=.03;
+  const shp=(w,h,r)=>{const s=new T.Shape(),x=-w/2,y=-h/2;s.moveTo(x+r,y);s.lineTo(x+w-r,y);s.absarc(x+w-r,y+r,r,-Math.PI/2,0);s.lineTo(x+w,y+h-r);s.absarc(x+w-r,y+h-r,r,0,Math.PI/2);s.lineTo(x+r,y+h);s.absarc(x+r,y+h-r,r,Math.PI/2,Math.PI);s.lineTo(x,y+r);s.absarc(x+r,y+r,r,Math.PI,Math.PI*1.5);return s};
+  const slab=(w,h,r,d,b)=>{const g=new T.ExtrudeGeometry(shp(w-2*b,h-2*b,r-b),{depth:d-2*b,bevelSize:b,bevelThickness:b,bevelSegments:4,curveSegments:20});g.translate(0,0,-(d-2*b)/2);return g};
+  const an=ren.capabilities.getMaxAnisotropy();
+  const card=new T.Group();
+  card.add(new T.Mesh(slab(w,h,r,t,.009),new T.MeshStandardMaterial({color:'#cfd8dd',metalness:1,roughness:.2})));
+  const faceMesh=(m,z)=>{const g=new T.ShapeGeometry(shp(w-.02,h-.02,r-.01),20),p=g.attributes.position,u=g.attributes.uv;for(let i=0;i<p.count;i++)u.setXY(i,p.getX(i)/w+.5,p.getY(i)/h+.5);
+    const o=tex(m.orm,0,an),q=new T.Mesh(g,new T.MeshPhysicalMaterial({map:tex(m.col,1,an),roughnessMap:o,metalnessMap:o,roughness:1,metalness:1,bumpMap:tex(m.bmp,0,an),bumpScale:1.1,envMapIntensity:1.15}));
+    q.position.z=z;if(z<0)q.rotation.y=Math.PI;return q};
+  card.add(faceMesh(front(),t/2+.0012),faceMesh(back(),-t/2-.0012));
+  // raised emblem, a real solid
+  const em=new T.Group(),steel=new T.MeshStandardMaterial({color:'#e8eef1',metalness:1,roughness:.16});
+  const enamel=new T.MeshPhysicalMaterial({color:'#0a78a8',metalness:.35,roughness:.28,clearcoat:1,clearcoatRoughness:.05});
+  em.add(new T.Mesh(slab(.6,.6,.09,.06,.018),steel));const inn=new T.Mesh(slab(.47,.47,.06,.066,.006),enamel);em.add(inn);em.rotation.z=Math.PI/4;
+  const eg=new T.Group();eg.add(em);
+  const lab=cv(512,512,(g)=>{g.fillStyle='#fff';g.font='600 200px Jost,Arial,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('SBK',256,268)});
+  const lm=new T.Mesh(new T.PlaneGeometry(.52,.52),new T.MeshStandardMaterial({color:'#f4f8fa',metalness:.6,roughness:.25,alphaMap:tex(lab,0,an),transparent:true}));lm.position.z=.0345;eg.add(lm);
+  eg.position.set((345/470-.5)*w,(.5-128*S/H)*h,t/2+.018);card.add(eg);
+  sc.add(card);
+  const flipper=new T.Group();flipper.scale.y=-1;flipper.position.y=2*FL;const twin=card.clone();flipper.add(twin);sc.add(flipper);
+
+  // polished stone desk; the twin below it reads as the reflection
+  const stone=cv(1024,1024,(g,w,h)=>{g.fillStyle='#1b2529';g.fillRect(0,0,w,h);for(let i=0;i<9000;i++){const v=20+Math.random()*50;g.fillStyle=`rgba(${v},${v+9},${v+14},.35)`;g.fillRect(Math.random()*w,Math.random()*h,1+Math.random()*3,1+Math.random()*2)}
+    g.strokeStyle='rgba(190,205,212,.10)';for(let i=0;i<14;i++){g.lineWidth=.6+Math.random()*1.8;let x=Math.random()*w,y=Math.random()*h;g.beginPath();g.moveTo(x,y);for(let k=0;k<14;k++){x+=Math.random()*90-20;y+=Math.random()*70-30;g.lineTo(x,y)}g.stroke()}});
+  const desk=new T.Mesh(new T.PlaneGeometry(40,40),new T.MeshStandardMaterial({map:tex(stone,1,an),metalness:.1,roughness:.32,transparent:true,opacity:.88,envMapIntensity:.35}));
+  desk.material.map.wrapS=desk.material.map.wrapT=T.RepeatWrapping;desk.material.map.repeat.set(5,5);
+  desk.rotation.x=-Math.PI/2;desk.position.set(0,FL,10.9);sc.add(desk);
+  const sh=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({transparent:true,depthWrite:false,map:tex(cv(256,256,g=>{const q=g.createRadialGradient(128,128,4,128,128,126);q.addColorStop(0,'rgba(0,0,0,.85)');q.addColorStop(.45,'rgba(0,0,0,.4)');q.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=q;g.fillRect(0,0,256,256)}))}));
+  sh.rotation.x=-Math.PI/2;sh.rotation.order='YXZ';sh.position.y=FL+.004;sc.add(sh);
+  const key=new T.PointLight('#fff1dc',26,0,2),rim=new T.PointLight('#8fd6ff',16,0,2);key.position.set(-2.4,2.6,3.4);rim.position.set(3,1.2,2.6);sc.add(key,rim);
+
+  let vw=0,vh=0;
+  const fit=()=>{const a=stage.clientWidth,b=stage.clientHeight;if(!a||(a===vw&&b===vh))return;vw=a;vh=b;ren.setSize(a,b,false);
+    const wide=a>=860,frac=wide?Math.min(.5,700/a):.88,pxW=Math.min(a*frac,wide?b*1.05:b*.86);
+    cam.aspect=a/b;const visW=w*a/pxW,d=visW/(2*Math.tan(cam.fov*Math.PI/360)*cam.aspect);
+    cam.position.set(0,.42,d);cam.lookAt(0,0,0);sc.fog.near=d+3;sc.fog.far=d+17;
+    const dx=wide?-a*.2:0,dy=wide?0:b*(.5-.345);cam.setViewOffset(a,b,dx,dy,a,b)};
+  new ResizeObserver(fit).observe(stage);fit();
+
+  let side=0,ry=calm?-.28:-2.6,rx=0,dragY=0,dragX=0,vel=0,down=null;
+  const flip=()=>{side++};
+  $('flip').onclick=flip;
+  stage.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,lx:e.clientX,ly:e.clientY,m:0};stage.setPointerCapture(e.pointerId)});
+  stage.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-down.lx,dy=e.clientY-down.ly;down.lx=e.clientX;down.ly=e.clientY;down.m+=Math.abs(dx)+Math.abs(dy);dragY+=dx*.0105;dragX=Math.max(-.6,Math.min(.6,dragX+dy*.006))});
+  const up=e=>{if(!down)return;if(e.type==='pointerup'&&down.m<8)flip();else{const n=Math.round(dragY/Math.PI);side+=n;dragY-=n*Math.PI}down=null};
+  stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+  let tx=0,ty=0;                                 // tilt the phone to move the light (Android; iPhone needs a prompt, so it is left out)
+  addEventListener('deviceorientation',e=>{if(calm||e.gamma==null)return;tx=Math.max(-1,Math.min(1,e.gamma/35));ty=Math.max(-1,Math.min(1,(e.beta-45)/35))});
+
+  const draw=(dt,time)=>{
+    if(!down){const k=Math.exp(-dt*5);dragY*=k;dragX*=k}
+    const sway=calm?0:Math.sin(time*.7),goal=side*Math.PI-.2+sway*.13+tx*.18+dragY;
+    ry+=(goal-ry)*(1-Math.exp(-dt*(down?22:4.2)));rx+=((calm?0:Math.sin(time*.53)*.03)+dragX+ty*.08-rx)*(1-Math.exp(-dt*8));
+    card.rotation.set(rx,ry,0);card.position.y=.02+(calm?0:Math.sin(time*.9)*.015);
+    twin.rotation.copy(card.rotation);twin.position.copy(card.position);
+    sh.rotation.set(-Math.PI/2,ry,0);sh.scale.set(w*1.12,.75,1);
+    key.position.x=-2.4+sway*1.3+tx*2;
+    ren.render(sc,cam);
+  };
+  live(stage,draw);
+  if(window.__shoot)window.__card=(s,d=0,x=0)=>{side=s;dragY=0;ry=s*Math.PI-.2+d;rx=x;fit();draw(0,0)};
+}
+
+/* ---------- scene 2: the building at dusk ---------- */
+const tw=$('tower');
+const boot=new IntersectionObserver(([e])=>{if(e.isIntersecting){boot.disconnect();building()}},{rootMargin:'500px'});boot.observe(tw);
+function building(){
+  const r2=setup(new T.WebGLRenderer({antialias:true}));tw.append(r2.domElement);
+  r2.shadowMap.enabled=true;r2.shadowMap.type=T.PCFSoftShadowMap;r2.toneMappingExposure=.95;
+  const sc=new T.Scene(),cam=new T.PerspectiveCamera(34,1,.5,400);
+  const sky=cv(1024,512,(g,w,h)=>{const s=g.createLinearGradient(0,0,0,h);[[0,'#15293d'],[.26,'#36566f'],[.4,'#8c8f92'],[.47,'#dda479'],[.5,'#f0b98a'],[.52,'#5a5a60'],[1,'#20292f']].forEach(q=>s.addColorStop(...q));g.fillStyle=s;g.fillRect(0,0,w,h)});
+  const st=tex(sky,1);st.mapping=T.EquirectangularReflectionMapping;sc.background=st;
+  {const p=new T.PMREMGenerator(r2);sc.environment=p.fromEquirectangular(st).texture;p.dispose()}
+  sc.fog=new T.Fog('#8f8078',60,190);
+  const sun=new T.DirectionalLight('#ffd2a8',2.6);sun.position.set(-34,26,24);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-34,right:34,top:44,bottom:-14,far:120});sun.shadow.bias=-.0006;sun.shadow.normalBias=.05;sc.add(sun,new T.HemisphereLight('#86a9c4','#3a3430',.7));
+  const M=(c,ro,me=0,x={})=>new T.MeshStandardMaterial({color:c,roughness:ro,metalness:me,...x});
+  const concrete=M('#d9d4cb',.8),dark=M('#3b444a',.55,.4),metal=M('#aeb8bd',.35,.9),leaf=M('#3f5b3a',.9),trunk=M('#7a6450',.95);
+  const box=(w,h,d,m,x,y,z,p=sc)=>{const b=new T.Mesh(new T.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=b.receiveShadow=true;p.add(b);return b};
+  const inst=(geo,m,list)=>{const o=new T.InstancedMesh(geo,m,list.length),k=new T.Object3D();list.forEach(([x,y,z,sx=1,sy=1,sz=1,ry=0],i)=>{k.position.set(x,y,z);k.scale.set(sx,sy,sz);k.rotation.y=ry;k.updateMatrix();o.setMatrixAt(i,k.matrix)});o.castShadow=o.receiveShadow=true;sc.add(o);return o};
+  // glass with rooms lit behind it
+  const glass=(cols,rows,lit)=>{const u=64,a=cv(cols*u,rows*u,(g,w,h)=>{g.fillStyle='#000';g.fillRect(0,0,w,h);for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){if(Math.random()>lit)continue;
+      const c=['#ffcf92','#ffe2b8','#ffbf7a','#f4e8d6'][Math.random()*4|0],X=x*u,Y=y*u,s=g.createLinearGradient(0,Y,0,Y+u);s.addColorStop(0,c);s.addColorStop(1,'#5a3d24');g.fillStyle=s;g.fillRect(X+3,Y+3,u-6,u-6);
+      g.fillStyle='rgba(40,24,14,.55)';if(Math.random()<.5)g.fillRect(X+3,Y+3,8+Math.random()*16,u-6);if(Math.random()<.5)g.fillRect(X+20+Math.random()*20,Y+u-24,18,21)}});
+    return new T.MeshStandardMaterial({color:'#4c6675',metalness:.85,roughness:.09,emissive:'#fff',emissiveMap:tex(a,1),emissiveIntensity:.8,envMapIntensity:1.1})};
+  const U=new T.BoxGeometry(1,1,1);
+  function tower(x,z,w,d,fl,lit,bal){
+    const f=.95,H=fl*f,y0=2.6,gm=[glass(Math.round(d/1.1),fl,lit),glass(Math.round(w/1.1),fl,lit)];
+    const core=new T.Mesh(new T.BoxGeometry(w,H,d),[gm[0],gm[0],dark,dark,gm[1],gm[1]]);core.position.set(x,y0+H/2,z);core.castShadow=core.receiveShadow=true;sc.add(core);
+    const sl=[],mu=[],rail=[];
+    for(let i=0;i<=fl;i++)sl.push([x,y0+i*f,z,w+.34,.13,d+.34]);
+    const nx=Math.round(w/1.1),nz=Math.round(d/1.1);
+    for(let i=0;i<=nx;i++)for(const s of[-1,1])mu.push([x-w/2+i*w/nx,y0+H/2,z+s*(d/2+.05),.07,H,.12]);
+    for(let i=0;i<=nz;i++)for(const s of[-1,1])mu.push([x+s*(w/2+.05),y0+H/2,z-d/2+i*d/nz,.12,H,.07]);
+    if(bal)for(let i=1;i<fl;i++)for(const s of[-1,1]){sl.push([x,y0+i*f,z+s*(d/2+.5),w*.46,.11,1.15]);rail.push([x,y0+i*f+.24,z+s*(d/2+1.05),w*.46,.36,.03])}
+    inst(U,concrete,sl);inst(U,metal,mu);
+    if(rail.length)inst(U,new T.MeshStandardMaterial({color:'#b9d3df',metalness:.3,roughness:.08,transparent:true,opacity:.42}),rail);
+    const top=y0+H;[[0,d/2,w+.34,.14],[0,-d/2,w+.34,.14],[w/2,0,.14,d+.34],[-w/2,0,.14,d+.34]].forEach(([a,b,c,e])=>box(c,.75,e,concrete,x+a,top+.37,z+b));
+    return top;
+  }
+  const top=tower(0,0,8.4,7,23,.4,true);
+  tower(-15,-9,7,7,15,.34);tower(14.5,-11,7.6,6.4,18,.3);tower(5,-25,8,8,27,.25);tower(-9,-30,9,7,21,.22);tower(27,-26,8,8,24,.2);tower(-29,-24,9,8,18,.2);
+  // roof plant: cooling units, tank, plant room
+  const fans=[];
+  for(let i=0;i<3;i++)for(let j=0;j<2;j++){const x=-2.7+i*1.75,z=.5+j*1.75;box(1.35,.85,1.35,metal,x,top+.55,z);for(let k=0;k<4;k++)box(1.37,.03,1.37,dark,x,top+.32+k*.15,z);
+    const ring=new T.Mesh(new T.CylinderGeometry(.52,.52,.16,32,1,true),new T.MeshStandardMaterial({color:'#3b444a',side:T.DoubleSide,roughness:.5}));ring.position.set(x,top+1.05,z);sc.add(ring);
+    const fan=new T.Group();for(let b=0;b<5;b++){const q=box(.46,.02,.17,dark,.24,0,0,new T.Group());const p=new T.Group();p.add(q);p.rotation.y=b*Math.PI*.4;q.rotation.x=.5;fan.add(p)}fan.position.set(x,top+1.04,z);sc.add(fan);fans.push(fan)}
+  box(2.6,1.7,2.1,concrete,-1.6,top+.9,-1.9);box(.8,1.25,.05,dark,-1.6,top+.68,-.83);
+  const tank=new T.Mesh(new T.CylinderGeometry(.85,.85,1.6,36),M('#e8e4db',.6));tank.position.set(2.4,top+.85,-1.9);tank.castShadow=true;sc.add(tank);
+  for(const z of[-.35,-.15])box(5.4,.1,.1,metal,.2,top+.28,z);
+  // lobby
+  const lob=tex(cv(1024,256,(g,w,h)=>{const s=g.createLinearGradient(0,0,0,h);s.addColorStop(0,'#ffe0b0');s.addColorStop(.2,'#d79a5c');s.addColorStop(.72,'#7d5232');s.addColorStop(.73,'#a58a6c');s.addColorStop(1,'#4b3a2c');g.fillStyle=s;g.fillRect(0,0,w,h);
+    for(let i=0;i<w;i+=16){g.fillStyle=`rgba(40,22,10,${.1+i*7%5*.05})`;g.fillRect(i,34,5,152)}
+    for(let i=0;i<9;i++){const x=60+i*113,q=g.createRadialGradient(x,26,2,x,60,90);q.addColorStop(0,'rgba(255,244,216,.95)');q.addColorStop(1,'rgba(255,220,160,0)');g.fillStyle=q;g.fillRect(x-90,0,180,170)}
+    g.fillStyle='#2b1d14';[[120,150,120,44],[330,162,70,30],[640,150,150,44],[870,162,80,30]].forEach(q=>g.fillRect(...q));g.fillStyle='#4e6b3f';[[290,120],[600,120],[830,125]].forEach(([x,y])=>{g.beginPath();g.ellipse(x,y,17,34,0,0,7);g.fill()})}),1);
+  const warm=new T.MeshStandardMaterial({color:'#6d5b48',emissive:'#fff',emissiveMap:lob,emissiveIntensity:.95,roughness:.12,metalness:.3});
+  box(10.4,2.2,8.6,warm,0,1.2,0);box(11.6,.36,9.8,concrete,0,2.45,0);
+  const col=[];for(let i=0;i<9;i++)for(const s of[-1,1])col.push([-5.2+i*1.3,1.2,s*4.36,.12,2.3,.16]);for(let i=0;i<7;i++)for(const s of[-1,1])col.push([s*5.26,1.2,-4.2+i*1.4,.16,2.3,.12]);inst(U,dark,col);
+  box(4.2,.16,2.6,concrete,0,2.0,5.9);box(.16,1.9,.16,metal,-1.9,1,6.9);box(.16,1.9,.16,metal,1.9,1,6.9);box(1.9,1.75,.08,M('#fff0d6',.2,0,{emissive:'#ffd9a4',emissiveIntensity:.9}),0,.98,4.42);box(.05,1.75,.12,dark,0,.98,4.46);
+  const lp=new T.PointLight('#ffc07a',40,16,2);lp.position.set(0,1.5,7.4);sc.add(lp);
+  // ground, road, palms, lamps
+  const gr=new T.Mesh(new T.PlaneGeometry(400,400),M('#4d4f50',.95));gr.rotation.x=-Math.PI/2;gr.receiveShadow=true;sc.add(gr);
+  box(24,.16,19,M('#b8afa2',.85),0,.08,1.5);
+  const road=new T.Mesh(new T.PlaneGeometry(200,6.5),M('#2c3034',.75));road.rotation.x=-Math.PI/2;road.position.set(0,.03,15.6);road.receiveShadow=true;sc.add(road);
+  inst(U,M('#e6e2d8',.7),Array.from({length:40},(_,i)=>[-78+i*4,.05,15.6,1.7,.02,.12]));
+  const px=[-10,-7.2,-4.4,4.4,7.2,10],leaves=[],tr=[];
+  px.forEach((x,i)=>{const h=3+(i*37%10)/12;tr.push([x,h/2,9.2,1,h,1]);for(let k=0;k<11;k++){const a=k/11*6.283+i;leaves.push([x,h,9.2,a,k%3])}});
+  inst(new T.CylinderGeometry(.1,.16,1,10),trunk,tr);
+  const lg=new T.PlaneGeometry(1.9,.36,8,2);{const p=lg.attributes.position;for(let i=0;i<p.count;i++){const u=(p.getX(i)+.95)/1.9;p.setXYZ(i,u*1.8,Math.sin(u*2.6)*.42-u*u*.75-Math.abs(p.getY(i))*.5,p.getY(i)*(1-u*.75))}lg.computeVertexNormals()}
+  leaf.side=T.DoubleSide;const lm=new T.InstancedMesh(lg,leaf,leaves.length),k=new T.Object3D();leaves.forEach(([x,y,z,a,v],i)=>{k.position.set(x,y,z);k.rotation.set(0,a,(v-1)*.28,'YXZ');k.updateMatrix();lm.setMatrixAt(i,k.matrix)});lm.castShadow=true;sc.add(lm);
+  [-11.4,11.4].forEach(x=>{box(.08,3.6,.08,dark,x,1.8,11);const b=new T.Mesh(new T.SphereGeometry(.17,20,14),new T.MeshBasicMaterial({color:'#ffe3b5'}));b.position.set(x,3.65,11);sc.add(b);const l=new T.PointLight('#ffc98c',14,12,2);l.position.set(x,3.4,11);sc.add(l)});
+  // distant city
+  inst(U,M('#56616a',.8,.2),Array.from({length:60},(_,i)=>{const a=Math.PI+.1+i/60*(Math.PI-.2),d=75+i*29%60,h=10+(i*47%100)/100*(i%7==0?48:22);return[Math.cos(a)*d,h/2,Math.sin(a)*d,5+i%4*2,h,6]}));
+
+  const V={all:[.62,15.5,46,12.6],roof:[.75,top+9,15,top+.2],lobby:[.12,3,20,2.9],floors:[-.62,17,29,14]};  // yaw, camera height, distance, look height
+  let cur=[...V.all],goal=V.all,yaw=0,drag=null;
+  $('views').onclick=e=>{const b=e.target.closest('button');if(!b)return;goal=V[b.dataset.v];yaw=0;[...$('views').children].forEach(x=>x.setAttribute('aria-pressed',x===b));if(innerWidth<860)tw.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})};
+  tw.onpointerdown=e=>{drag=e.clientX;tw.setPointerCapture(e.pointerId)};tw.onpointermove=e=>{if(drag==null)return;yaw=Math.max(-.85,Math.min(.85,yaw-(e.clientX-drag)*.006));drag=e.clientX};tw.onpointerup=tw.onpointercancel=()=>drag=null;
+  let vw=0,vh=0;const fit=()=>{const a=tw.clientWidth,b=tw.clientHeight;if(!a||(a===vw&&b===vh))return;vw=a;vh=b;r2.setSize(a,b,false);cam.aspect=a/b;cam.updateProjectionMatrix()};
+  new ResizeObserver(fit).observe(tw);fit();
+  const draw=(dt,time)=>{const q=1-Math.exp(-dt*2.6);cur=cur.map((v,i)=>v+(goal[i]+(i?0:yaw+(calm?0:Math.sin(time*.16)*.12))-v)*q);
+    const z=cam.aspect<.8?1.12:1;cam.position.set(Math.sin(cur[0])*cur[2]*z,cur[1],Math.cos(cur[0])*cur[2]*z);cam.lookAt(0,cur[3],0);if(!calm)fans.forEach(f=>f.rotation.y+=dt*7);r2.render(sc,cam)};
+  live(tw,draw);
+  if(window.__shoot)window.__tower=v=>{cur=[...V[v]];fit();draw(0,0)};
+}
+}
+</script>
 </body>
 </html>
